@@ -79,17 +79,12 @@ authorization may still be necessary.
 The agent generated a machine-readable discovery
 plan saved in discovery.json.
 
-## Important Distinction
+## Current Status
 
-This test verified public catalog discovery and
-service metadata retrieval.
+Bandit Agent v0.1 successfully retrieves translation-service metadata from the public peaqOS Machine Market catalog.
 
-It did not:
-- Authenticate BANDIT's DID with Scale.
-- Pair an agent to the machine.
-- Create a paid Market order.
-- Execute a translation API request.
-- Execute a robot motion.
+The prototype selects a Solana-compatible provider and generates a JSON execution plan. Machine authentication, agent pairing, payment execution, and robot control are not implemented in this version.
 
-The Google Cloud Translation catalog entry is
-separate from the Qwen-MT direct-payment test.
+Authenticated market ordering remains dependent on peaqOS Scale availability.
+
+
