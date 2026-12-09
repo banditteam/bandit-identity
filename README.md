@@ -42,4 +42,20 @@ Official decentralized machine identity and public metadata for BANDIT, an open-
 - [Peaq Announcement](https://x.com/peaq/status/2122385200575320234)
 
 
+## Machine Market & Agent Experiments
 
+Beyond its on-chain identity, BANDIT is exploring how autonomous machines can discover and consume external services through peaqOS.
+
+We are documenting early experiments with service discovery, machine payments, and agent-driven interactions.
+
+**Current progress:**
+- **Paid AI Translation:** Successfully tested Qwen-MT Lite using a direct Solana USDC payment channel.
+- **Machine Market Discovery:** Built Bandit Agent v0.1, which queries the public peaqOS catalog, discovers available translation services, and generates structured execution plans.
+- **Next:** Connect translated instructions to BANDIT's motion controller and prepare for native peaqOS Scale integration.
+
+These experiments are separate from BANDIT's existing on-chain identity registration. Native peaqOS Scale ordering remains pending availability.
+
+**Resources:**
+- [Agent prototype](./agent/)
+- [Experiment #001 — Paid AI Translation](./experiments/001-paid-translation/)
+- [Experiment #002 — Machine Market Discovery](./experiments/002-market-discovery/)
