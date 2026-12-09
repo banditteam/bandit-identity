@@ -9,9 +9,11 @@ Solana mainnet
 ESVziB4LTNBh3mwSs3AZ88M5YMciumfqb7mrdx2yJNhq
 
 Explorer:
+https://solscan.io/tx/5Z8DBGHbEibVWBXHSjAPkVsDaTscuiodEjM7nKC7v4PfTuxWMJ3WbgaKHDWAjXUqQzgpZBZ5GABDoE5Ss91GGZhh
 
-https://solscan.io/account/ESVziB4LTNBh3mwSs3AZ88M5YMciumfqb7mrdx2yJNhq
+https://solscan.io/tx/w457odV6ZvruPY8pn2vV9ovidwNDcDKyZeBhyZDiLavopTKrqwWWNwcVuz6YQagk6cdAnyc4dQkjvFP81suWti9
 
+But happy to set up a separate base wallet
 ## Channel Opening
 
 Date: 2026-12-03
