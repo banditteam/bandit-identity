@@ -83,7 +83,6 @@ motion controller.
 
 ## Next Steps
 
-1. Add the original terminal screenshot.
-2. Preserve the on-chain settlement evidence.
-3. Connect translated commands to validated motions.
-4. Integrate peaqOS Scale ordering when available.
+1. Preserve the on-chain settlement evidence.
+2. Connect translated commands to validated motions.
+3. Integrate peaqOS Scale ordering when available.
