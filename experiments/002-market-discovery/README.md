@@ -93,10 +93,3 @@ It did not:
 
 The Google Cloud Translation catalog entry is
 separate from the Qwen-MT direct-payment test.
-
-## Next Steps
-
-- Build reusable capability-to-service matching.
-- Prepare secure machine onboarding and agent pairing.
-- Add authenticated orders after Scale reopens.
-- Connect service responses to BANDIT's controllers.
