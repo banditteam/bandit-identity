@@ -81,8 +81,13 @@ peaqOS Scale market order.
 The translation was NOT yet connected to BANDIT's
 motion controller.
 
-## Next Steps
+## Verification
 
-1. Preserve the on-chain settlement evidence.
-2. Connect translated commands to validated motions.
-3. Integrate peaqOS Scale ordering when available.
+The recorded API response, request payload, and Solana payment-channel details are documented in this experiment.
+
+- [Translation request](./request.json)
+- [Qwen-MT response](./response.json)
+- [Solana transaction records](./transactions.md)
+- [Execution evidence](./evidence/)
+
+The translation completed successfully through a direct Solana payment flow. No authenticated peaqOS Scale order or robot motion was executed.
