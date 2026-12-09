@@ -40,27 +40,3 @@ USDC distribution:
 Transaction signature prefix:
 
 w457odV6Zvru...
-
-## Verification Notes
-
-Transaction signatures above are abbreviated.
-
-Use the wallet explorer link to inspect the
-full signatures and verify transfers.
-
-Do not construct Solscan transaction URLs
-from abbreviated signatures.
-
-The recorded payment settlement is associated
-with the direct Qwen-MT translation experiment.
-
-This is not proof of an authenticated peaqOS
-Machine Market order.
-
-## Evidence to Add
-
-Save screenshots of the finalized Solscan
-transactions inside the evidence directory.
-
-Do not publish private keys, seed phrases,
-wallet recovery files, or payment credentials.
