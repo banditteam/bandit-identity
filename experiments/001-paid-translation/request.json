@@ -1,0 +1,13 @@
+{
+  "model": "qwen-mt-lite",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Lève la main."
+    }
+  ],
+  "translation_options": {
+    "source_lang": "French",
+    "target_lang": "English"
+  }
+}

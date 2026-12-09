@@ -1,0 +1,28 @@
+{
+    "agent":  "BANDIT",
+    "version":  "0.1",
+    "timestamp":  "2026-12-03T19:34:50.9969147Z",
+    "instruction":  "Lève la main.",
+    "requestedCapability":  "translation",
+    "discovery":  {
+                      "status":  "successful",
+                      "source":  "peaqOS Machine Market public catalog",
+                      "matchingServices":  1
+                  },
+    "selectedService":  {
+                            "id":  "pay-sh:solana-foundation-google-translate:post-v3-projects-projectsid-locations-locationsid",
+                            "executionMode":  "native",
+                            "blockchain":  "solana",
+                            "paymentRail":  "mpp",
+                            "name":  "Cloud Translation API post v3 projects projectsid locations locationsid",
+                            "endpoint":  "https://translate.google.gateway-402.com/v3/projects/{projectsId}/locations/{locationsId}:translateText",
+                            "provider":  "pay-sh",
+                            "tokens":  "CASH/PYUSD/USDC/USDG/USDT",
+                            "integrationStatus":  "setup-required"
+                        },
+    "execution":  {
+                      "status":  "not_executed",
+                      "payment":  "not_initiated",
+                      "nextStep":  "Configure provider and await Scale ordering access"
+                  }
+}

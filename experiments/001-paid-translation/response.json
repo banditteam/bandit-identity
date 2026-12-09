@@ -1,0 +1,22 @@
+{
+  "id": "chatcmpl-46c5c249-d382-95f4-b6e4-61b6ecdaa008",
+  "object": "chat.completion",
+  "created": 1796309809,
+  "model": "qwen-mt-lite",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Raise your hand."
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 33,
+    "total_tokens": 37,
+    "completion_tokens": 4
+  }
+}
